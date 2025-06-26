@@ -1,1 +1,1 @@
-Welcome to the MaxxiChargeConnect wiki!
+Wikki von MaxxiChargeConnect
