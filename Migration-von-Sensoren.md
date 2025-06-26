@@ -1,1 +1,1 @@
-Beschreibung der Migration von Sensoren zu MaxxxChargeConnect
+Beschreibung der Migration von Sensoren zu MaxxxChargeConnect!
