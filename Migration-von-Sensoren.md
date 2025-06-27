@@ -38,7 +38,39 @@ beschrieben, eine andere Datenbank für HA verwendet, kann die Migrationsfunktio
 
 ## Voraussetzungen
 
-## WICHTIG - Bevor es losgeht
+### HACS
+
+Auf dem HA System muss HACS (Home Assistant Community Store) installiert sein. Informationen dazu findet man hier:
+
+https://www.hacs.xyz/
+
+sowie in diversen YT Videos, die die Installation und die Benutzung von HACS erklären.
+
+### MaxxiChargeConnect
+
+Mittels HACS wird MaxxiChargeConnect installiert. Dabei bitte nur den 1. Schritt der Installationsdokumentation - Abschnitt "Installation" ausführen. Die anderen Schritte werden im Rahmen der Migration erklärt. Es lohnt sich natürlich immer schon mal weiter zu lesen um zu sehen, was noch kommt.
+
+https://github.com/Joern-R/MaxxiChargeConnect/blob/main/documentation/doc.md#%EF%B8%8F-installation
+
+### Empfehlung: Spook 👻 Your homie.
+
+Spook ist eine Toolbox für HA, die ich gerade in Hinblick auf eine geplante Migration nur wärmsten empfehlen kann. Es werden fehlerhafte, verwaiste Entitäten angezeigt, ebenso wie Dashboard, deren Entitäten nicht mehr existieren und noch vieles mehr. Insbesondere wenn die "alten" Entitäten an vielen Stellen im HA System benutzt wurde, hilft das Tool die Stellen zu identifizieren und man kann dann schneller alles wieder zum laufen bringen.
+
+Alle Infos und Installationsguides findet ihr hier:
+
+https://spook.boo/
+
+## WICHTIG - Bevor es losgeht unbedingt Lesen und BEACHTEN
+
+**ACHTUNG:** 
+
+Die Migration der Sensoren wurde soweit inhaltlich und zeitlich möglich getestet, trotzdem kann es aufgrund spezifischer Systemeigenschaften (Konfiguration, Technologie, oder anderer Gründe ...) Probleme/Fehler geben. Oder das Ergebnis der Migration entspricht einfach nicht Euren Erwartungen. Daher in jedem Fall vor der Migration ein "Backup" des kompletten HA Systems machen, diese von HA Rechner runterladen und an sicherer Stelle speichern. Wer sich nicht sicher ist, ob das Backup funktioniert hat,... sollte ich jedem Fall auch die Wiederherstellung aus einem Backup "üben". Das beste Backup nützt nichts, wenn die Wiederherstellung nicht klappt.
+
+**HINWEIS:** 
+
+BACKUP - VERSCHLUESSELUNG: Seit einigen Releases werden Backups von HA standardmässig verschlüsselt. Wenn Ihr mit einem verschlüsselten Backup arbeitet, bitte nicht vergessen auch den Verschlüsselungscode - HA nennt das "Notfallset" herunterzuladen. Sonst nützt das beste Backup nichts !
+
+
 
 
 
