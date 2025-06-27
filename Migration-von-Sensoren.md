@@ -1,4 +1,4 @@
-# Hintergrund
+## Hintergrund
 
 Vor der Entwicklung der MaxxiChargeConnect HACS Integration gab es bereits eine Möglichkeit (a) das lokale Maxxicharge CCU V1 API an HA anzubinden sowie (b) die Maxxicharge Konfiguration in HA auszulesen und (c) auch Konfigurationsdaten zu verändert (z.B. in Automatisierungen). 
 
@@ -16,7 +16,7 @@ Für bereits bestehenden HA Installation bietet MaxxiChargeConnect Unterstützun
 
 Wie für MaxxiChargeConnect selbst, gilt auch für die Migration der Haftungsausschluss:
 
-# 🚫 Haftungsausschluss
+## 🚫 Haftungsausschluss
 Diese Software wird ohne jegliche Gewährleistung bereitgestellt.
 Die Nutzung erfolgt auf eigene Gefahr. Ich übernehme keine Haftung für:
 
@@ -28,10 +28,17 @@ fehlerhafte oder veraltete Messwerte
 
 Kompatibilitätsprobleme mit zukünftigen Home Assistant-Versionen  
 
-# Limitationen
+## Limitationen
 
+Die Migration verwendet SQLite Funktionalität, um historischen Daten von den "alten" Sensoren zu den neuen MaxxiChargeConnect Sensoren zu übertragen. SQLite ist die Default Datenbank von Homeassistant, sollte daher auch in den meisten HA Installationen genutzt werden. Wenn jemand, wie in der Dokumentation 
 
-# Voraussetzungen
+https://www.home-assistant.io/docs/backend/database/
+
+beschrieben, eine andere Datenbank für HA verwendet, kann die Migrationsfunktionalität leider nicht verwenden und muss selbst schauen, ob und wie historische Daten der vorhandenen Sensoren auf die neuen MaxxiChargeConnect Sensoren migriert werden können.
+
+## Voraussetzungen
+
+## WICHTIG - Bevor es losgeht
 
 
 
