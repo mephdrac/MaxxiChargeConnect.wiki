@@ -14,6 +14,9 @@ Mit der neu entwickelten Integration über HACS (Home Assistant Community Store)
 
 Für bereits bestehenden HA Installation bietet MaxxiChargeConnect Unterstützung, um die historischen Daten der über die .yaml Konfiguration bereitgestellten Sensoren auf die neuen MaxxiChargeConnect Sensoren zu migrieren. Die Migration orientiert sich dabei an der Namensgebung der Sensoren in der .yaml Konfiguration und versucht für diese ein passendes Mapping auf die neuen Sensoren bereitzustellen. Das Mapping kann manuell angepasst werden, so daß auch bei Änderungen gegenüber der .yaml Konfiguration in dem o.g. Repository Migrationsunterstützung existiert. 
 
+**Hinweis:** Die Migration erfolgt nicht "automatisch", sondern anhand einer vom Migrationstool erzeugten Mapping Liste ("Alter Sensor" -> "Neuer Sensor"). Diese Liste kann vor der Migration von Datenbankeinträgen natürlich entsprechend der Namensgebung der eigenen alten/zu migrierenden Sensoren angepasst werden. Durch diese Flexibilität kann die Migrationsfunktion auch bei HA Systemen eingesetzt werden, die nicht 1:1 die Sensoren der .yaml Lösung enthalten/verwenden.
+
+
 Wie für MaxxiChargeConnect selbst, gilt auch für die Migration der Haftungsausschluss:
 
 ## 🚫 Haftungsausschluss
