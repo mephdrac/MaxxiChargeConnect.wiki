@@ -1,5 +1,3 @@
-Auf dieser Seite werden die 
-
 ## Voraussetzungen
 
 Wer hier startet, hat die Wiki-Seite 
