@@ -68,7 +68,43 @@ Die Migration der Sensoren wurde soweit inhaltlich und zeitlich möglich geteste
 
 **HINWEIS:** 
 
-BACKUP - VERSCHLUESSELUNG: Seit einigen Releases werden Backups von HA standardmässig verschlüsselt. Wenn Ihr mit einem verschlüsselten Backup arbeitet, bitte nicht vergessen auch den Verschlüsselungscode - HA nennt das "Notfallset" herunterzuladen. Sonst nützt das beste Backup nichts !
+BACKUP - VERSCHLUESSELUNG: Seit einigen Releases werden Backups von HA standardmässig verschlüsselt. Wenn Ihr mit einem verschlüsselten Backup arbeitet, bitte nicht vergessen auch den Verschlüsselungscode - HA nennt das "Notfallset" - herunterzuladen. Sonst nützt das beste Backup nichts !
+
+## Migrationsvarianten
+
+Abhängig davon wie welche Teile von 
+
+https://github.com/Joern-R/maxxicharge-local-ha
+
+Ihr in Eurem System umgesetzt habt, gibt es kleinere Unterschiede bei den Migrationsschritten. Um das in den nachfolgenden Beschreibungen zu vereinfachen, werden nachfolgend die zwei häufigsten Szenarien für das Quellsystem definiert:
+
+### Quellszenario A
+
+In diesem Szenario wird ausschließlich das offizielle Maxxicharge API als Sensoren in HA abgebildet. Beschreibung dazu hier:
+
+https://github.com/Joern-R/maxxicharge-local-ha?tab=readme-ov-file#1-lokale-integration-der-maxxicharge-betriebsdaten-offiziell
+
+Dieses Szenario entspricht bzgl. der Integration zwischen Maxxicharge und HA auch dem, was im HA Quickstart Szenario bereitgestellt wurde:
+
+https://github.com/Joern-R/maxxicharge-local-ha-quickstart
+
+### Quellszenario B
+
+In diesem Szenario sind alle Abschnitte der HA Integration umgesetzt - Details hier 
+
+https://github.com/Joern-R/maxxicharge-local-ha
+
+D.h. es werden die Maxxicharge Daten empfangen, die Konfigurationwerte werden aus "maxxi.local" ausgelesen und es gibt Aktionen, um einige
+steuerungsrelevante Werte über die "maxxi.local" Schnittstelle zu ändern. 
+
+### Quellszenarien und MaxxiChargeConnect
+
+Der von MaxxiChargeConnect bereitgestellte Funktionsumfang entspricht dem **Quellszenario B**. Bei der Migration liegt der Schwerpunkt allerdings bei 
+der Historie der Verbrauchswerten. Es werden z.B. werden keine Automatisierungensaktionen zum Setzen von Konfigurationswerten werden nicht automatisch angepasst.
+
+
+
+
 
 
 
