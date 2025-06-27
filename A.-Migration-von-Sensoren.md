@@ -50,15 +50,15 @@ sowie in diversen YT Videos, die die Installation und die Benutzung von HACS erk
 
 ### MaxxiChargeConnect
 
-Mittels HACS wird MaxxiChargeConnect installiert. Dabei bitte **nur den ersten Schritt der Anleitung - Abschnitt "Installation"** ausführen. Die anderen Schritte werden im Rahmen der Migration erklärt. Es lohnt sich natürlich immer schon mal weiter zu lesen um zu sehen, was noch kommt.
+Mittels HACS wird MaxxiChargeConnect installiert. Dabei bitte **nur den ersten Schritt der Anleitung - Abschnitt "Installation"** ausführen. Die anderen Schritte werden im Rahmen der Migration erklärt und durchgeführt. Es lohnt sich natürlich immer, schon mal weiter zu lesen, um besser zu verstehen, was noch kommt.
 
 https://github.com/Joern-R/MaxxiChargeConnect/blob/main/documentation/doc.md#%EF%B8%8F-installation
 
 ### Empfehlung: Spook 👻 Your homie.
 
-Spook ist eine Toolbox für HA, die ich gerade in Hinblick auf eine geplante Migration nur wärmsten empfehlen kann. Es werden fehlerhafte, verwaiste Entitäten angezeigt, ebenso wie Dashboard, deren Entitäten nicht mehr existieren und noch vieles mehr. Insbesondere wenn die "alten" Entitäten an vielen Stellen im HA System benutzt wurde, hilft das Tool die Stellen zu identifizieren und man kann dann schneller alles wieder zum laufen bringen.
+Spook ist eine Toolbox für HA, die ich gerade in Hinblick auf eine geplante Migration nur wärmsten empfehlen kann. Es werden fehlerhafte, verwaiste Entitäten angezeigt, ebenso wie Dashboards, bei denen Entitäten nicht mehr existieren und noch vieles mehr. Insbesondere wenn die "alten" Entitäten an vielen Stellen im HA System benutzt wurde, hilft das Tool, die Stellen zu identifizieren und man kann einfacher alles wieder zum Laufen bringen.
 
-Alle Infos und Installationsguides findet ihr hier:
+Alle Infos und Installationsguides findet Ihr hier:
 
 https://spook.boo/
 
@@ -66,7 +66,7 @@ https://spook.boo/
 
 **ACHTUNG:** 
 
-Die Migration der Sensoren wurde soweit inhaltlich und zeitlich möglich getestet, trotzdem kann es aufgrund spezifischer Systemeigenschaften (Konfiguration, Technologie, oder anderer Gründe ...) Probleme/Fehler geben. Oder das Ergebnis der Migration entspricht einfach nicht Euren Erwartungen. Daher in jedem Fall vor der Migration ein "Backup" des kompletten HA Systems machen, diese von HA Rechner runterladen und an sicherer Stelle speichern. Wer sich nicht sicher ist, ob das Backup funktioniert hat,... sollte ich jedem Fall auch die Wiederherstellung aus einem Backup "üben". Das beste Backup nützt nichts, wenn die Wiederherstellung nicht klappt.
+Die Migration der Sensoren wurde soweit inhaltlich und zeitlich möglich getestet, trotzdem kann es aufgrund spezifischer Systemeigenschaften (Konfiguration, Technologie, andere Gründe, ...) Probleme/Fehler bei der Migration selbst geben. Oder das Ergebnis der Migration (Daten) entspricht einfach nicht Euren Erwartungen. Daher in jedem Fall vor der Migration ein "Backup" des kompletten HA Systems machen, dieses vom HA Rechner runterladen und an sicherer Stelle speichern. Wer sich nicht sicher ist, ob das Backup funktioniert hat und auch verwendbar ist,... sollte ich jedem Fall auch die Wiederherstellung aus einem Backup "üben". Das beste Backup nützt nichts, wenn die Wiederherstellung nicht klappt.
 
 **HINWEIS:** 
 
@@ -74,11 +74,11 @@ BACKUP - VERSCHLUESSELUNG: Seit einigen Releases werden Backups von HA standardm
 
 ## Migrationsvarianten
 
-Abhängig davon wie welche Teile von 
+Abhängig davon welche Teile von 
 
 https://github.com/Joern-R/maxxicharge-local-ha
 
-Ihr in Eurem System umgesetzt habt, gibt es kleinere Unterschiede bei den Migrationsschritten. Um das in den nachfolgenden Beschreibungen zu vereinfachen, werden nachfolgend die zwei häufigsten Szenarien für das Quellsystem definiert:
+Ihr in Eurem System umgesetzt habt, gibt es kleinere Unterschiede bei den Migrationsschritten. Um die Varianten in den nachfolgenden Schritten zu berücksichtigen, werden nachfolgend die zwei häufigsten Szenarien für das Quellsystem definiert:
 
 ### Quellszenario A
 
@@ -92,17 +92,17 @@ https://github.com/Joern-R/maxxicharge-local-ha-quickstart
 
 ### Quellszenario B
 
-In diesem Szenario sind alle Abschnitte der HA Integration umgesetzt - Details hier 
+In diesem Szenario sind alle Abschnitte der HA Integration umgesetzt - Details hier: 
 
 https://github.com/Joern-R/maxxicharge-local-ha
 
-D.h. es werden die Maxxicharge Daten empfangen, die Konfigurationwerte werden aus "maxxi.local" ausgelesen und es gibt Aktionen, um einige
-steuerungsrelevante Werte über die "maxxi.local" Schnittstelle zu ändern. 
+D.h. es werden die Maxxicharge API Daten in HA empfangen, die Konfigurationwerte werden aus "maxxi.local" ausgelesen und es gibt Aktionen, um einige
+steuerungsrelevante Werte über auch von "maxxi.local" genutzte Schnittstelle zu ändern. 
 
 ### Quellszenarien und MaxxiChargeConnect
 
-Der von MaxxiChargeConnect bereitgestellte Funktionsumfang entspricht dem **Quellszenario B**. Bei der Migration liegt der Schwerpunkt allerdings bei 
-der Historie der Verbrauchswerten. Es werden z.B. werden keine Automatisierungensaktionen zum Setzen von Konfigurationswerten werden nicht automatisch angepasst.
+Der von MaxxiChargeConnect bereitgestellte Funktionsumfang entspricht dem **Quellszenario B**. Bei der Migration liegt der Schwerpunkt allerdings auf 
+der Historie von Verbrauchswerten. Es werden z.B. werden keine Automatisierungensaktionen zum Setzen von Konfigurationswerten angepasst.
 
 
 
