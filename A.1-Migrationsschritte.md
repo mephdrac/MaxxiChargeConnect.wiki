@@ -1,0 +1,8 @@
+Auf dieser Seite werden die 
+
+## Voraussetzungen
+
+Wer hier startet, hat die Seite 
+
+
+gelesen, verstanden, akzeptiert den Haftungsauschluss und hat ein funktionsfähiges Backup seiner HA Installation erstellt, heruntergeladen und getestet.
