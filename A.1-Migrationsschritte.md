@@ -87,8 +87,8 @@ im Homeassistant Verzeichnis überprüfen. Der Migrationsservice dokumentiert do
 **Wichtig:** Wenn Problem im Log auftauchen, bitte aufgrund der Infos im Log versuchen, die Problemauslöser zu verstehen und herauszufinden wie dieser beseitigt werden kann. Da nicht klar ist, ob die Migration nach Beseitigung des Auslösern ohne Datenverlust und weitere Probleme neu gestartet werden kann ist die empfohlene Vorgehensweise wie folgt:
 
 1. Verstehen was der Problemauslöser ist - Beseitigung ausprobieren.
-2. Das vor der Migration erstelle Backup wieder einspielen
-3. Den unter 1. gefundenen Problemgrund beseitigen.
+2. Das vor der Migration erstellte Backup wieder einspielen
+3. Den unter 1. gefundenen Problemgrund beseitigen
 4. Neues Backup erstellen und herunterladen
 5. Migration von vorne durchführen
 6. Wenn alles ok ist, mit den Nacharbeiten (separate Wiki-Seite) weitermachen
