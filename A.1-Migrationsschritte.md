@@ -33,4 +33,42 @@ Dort dann die Felder entsprechend der Dokumentation ausfüllen. Um die Migration
 
 Das Gerät wurde mit ALLEN in der Integration verfügbaren Sensoren angelegt. Unabhängig von Quell Scenario A oder B werden auch die Sensoren zum Auslesen der Konfigurationswerte sowie zum Ändern von Konfigurationswerten erzeugt. Wird keine oder eine falsche IP Adresse für die CCU angegeben, dann werden diese Sensoren NICHT gefüllt (Auslesen) oder funktionieren nicht (Ändern).
 
-###
+Zusätzlich wird die Liste der migrierbaren Sensoren erzeugt und in den Benachrichtigungen angezeigt. Daher bitte unbedingt warten, bis diese Liste auftaucht, bevor der nächste Schritt ausgeführt werden kann.
+
+## Schritt 3 - Sensoren migrieren
+
+Wenn alles geklappt hat, findet sich in den Benachrichtigungen eine zweiteilige Liste von Sensoren (jeweils Paar "old_sensor" und "new_sensor"). Im ersten Teil der Liste finden sich die "Riemann Summensensoren" für die Migration, im zweiten Teil der Liste die übrigen Sensore. Wenn ein Sensor nicht erkannt wurde, kann da auch als Text stehen, dass Quell- oder Zielsensor noch selbst einzutragen ist. Dann wurde bei dem .yaml Template Sensoren entweder die Unique_Ids geändert, oder es sind weitere Sensoren gefunden worden, die bisher nicht bekannt waren. Dann bitte selbst durchschauen, und entsprechenden Sensorpaare für die Migration raussuchen.
+
+In der .yaml Template "Standardinstallation" wurden in den Tests immer alle relevanten Sensoren gefunden. Ist dies der Fall, kann direkt mit den gefundenen Sensoren weitergemacht werden.
+
+**Hinweis:** Es wird hier bewusst keine Liste der Sensoren eingefügt. Nur die automatischen gefundenen und ggf. manuell angepassten Sensoren aus Eurer konkreten Installation dürfen dem Migrationsservice übergeben werden. 
+
+### Schritt 3a - Riemann Sensoren migrieren
+
+Die Migration erfolgt mittels Service/Aktion "maxxi_charge_connect.migration_von_yaml_konfiguration". Dazu im Menü:
+
+``` Entwicklungswerkzeuge -> "Tab" Aktionen" ``` wählen und den o.g. Service im Feld "Aktion" eintragen und bestätigen.
+
+Danach sieht es wie folgt aus:
+
+![Migration Vorbereitung](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_3.png)
+
+Jetzt das Feld "Sensor-Mapping" "ankreuzen" und denAbschnitt der Riemann Sensoren aus der Benachrichtigung kopieren.
+
+![Migration Vorbereitung](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_4.png)
+
+Am Ende "AKTION AUSFÜHREN" drücken und WARTEN !
+
+**WICHTIG:** Die Migration kann ein paar Sekunden oder auch ein paar Minuten dauern. Es findet während der Migration keine Information über den Fortschritt statt. Bitte keine weiteren Aktionen starten, sondern warten, bis in den Benachrichtigungen eine neue Nachricht auftaucht. Die Nachricht informiert darüber, dass die Migration abgschlossen ist und wie viele Sensoren migriert wurden:
+
+![Migration Schritt 1 fertig](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_5.png)
+
+
+
+
+
+
+
+
+
+
