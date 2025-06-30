@@ -76,6 +76,26 @@ Sensoren aktiv und einige andere Umstellungen, die nur manuell erfolgen können 
 
 ["A.2 Migrationsnacharbeiten"](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten)
 
+## Problembehandlung
+
+Wenn die Anzahl der migrierten Sensoren in den Meldungen nicht mit der Anzahl zu migrierender Sensoren übereinstimmt, oder die Migration auch nach längerem Warten nicht abgeschlossen ist und die o.g. Erfolgsmeldung(en) nicht in den Benachrichtigungen auftaucht, bitte per Editor die Log-Datei:
+
+```home-assisant.log``` 
+
+im Homeassistant Verzeichnis überprüfen. Der Migrationsservice dokumentiert dort im Detail welche Sensoren, welche Datenbankeinträge migriert worden sind und es sollte feststellbar sein, bei welchem Sensor die Migration nicht funktioniert hat, oder sogar komplett abgebrochen ist.
+
+**Wichtig:** Wenn Problem im Log auftauchen, bitte aufgrund der Infos im Log versuchen, die Problemauslöser zu verstehen und herauszufinden wie dieser beseitigt werden kann. Da nicht klar ist, ob die Migration nach Beseitigung des Auslösern ohne Datenverlust und weitere Probleme neu gestartet werden kann ist die empfohlene Vorgehensweise wie folgt:
+
+1. Verstehen was der Problemauslöser ist - Beseitigung ausprobieren.
+2. Das vor der Migration erstelle Backup wieder einspielen
+3. Den unter 1. gefundenen Problemgrund beseitigen.
+4. Neues Backup erstellen und herunterladen
+5. Migration von vorne durchführen
+6. Wenn alles ok ist, mit den Nacharbeiten (separate Wiki-Seite) weitermachen
+7. Wenn es wieder nicht geklappt hat, wieder bei 1. dieser Liste starten
+
+
+
 
 
 
