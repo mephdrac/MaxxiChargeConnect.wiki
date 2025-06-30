@@ -63,6 +63,11 @@ Am Ende "AKTION AUSFÜHREN" drücken und WARTEN !
 
 ![Migration Schritt 1 fertig](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_5.png)
 
+### Schritt 3b - Die anderen Sensoren migrieren 
+
+Das gleiche Verfahren, wie bei Schritt 3a jetzt für den 2. Block der in der Migrationsbenachrichtigung aufgeführten Sensoren ausführen. 
+
+**WICHTIG:** Die Migration kann ein paar Sekunden oder auch ein paar Minuten dauern. Es findet während der Migration keine Information über den Fortschritt statt. Bitte keine weiteren Aktionen starten, sondern warten, bis in den Benachrichtigungen eine weitere neue Nachricht auftaucht. Die Nachricht informiert darüber, dass die Migration abgschlossen ist und wie viele Sensoren migriert wurden.
 
 
 
