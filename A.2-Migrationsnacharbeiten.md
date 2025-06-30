@@ -1,4 +1,4 @@
-Wer hier startet, hat die Wiki-Seite
+Wer hier angekommen ist, hat die Wiki-Seite
 
 [https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.1-Migrationsschritte
 ](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.1-Migrationsschritte)
