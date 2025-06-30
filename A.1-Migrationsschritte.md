@@ -71,10 +71,13 @@ Das gleiche Verfahren, wie bei Schritt 3a jetzt für den 2. Block der in der Mig
 
 ## Datenbankmigration abgeschlossen
 
-Die Datenbankmigration der alten Sensoren auf die neuen Sensoren ist jetzt abgeschlossen. Im System sind allerdings noch beide Gruppen von 
-Sensoren aktiv und einige andere Umstellungen, die nur manuell erfolgen können fehlen noch. Die finden auf der Wiki Seite:
+Sinnvollerweise schaut man jetzt noch ins Homeassistant Log, ob dort irgendwelche Fehler dokumentiert sind.
 
-[A.2 Migrationsnacharbeiten](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten)
+```home-assistant.log``` 
+
+Wenn dort keine Fehler gelistet sind, ist der erste Abschnitt erledigt. Die Datenbankmigration der alten Sensoren auf die neuen Sensoren ist jetzt abgeschlossen. Im System sind allerdings noch beide Gruppen von Sensoren aktiv und einige andere Umstellungen, die nur manuell erfolgen können, fehlen noch. Diese finden auf der Wiki Seite:
+
+[https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten)
 
 ## Problembehandlung
 
