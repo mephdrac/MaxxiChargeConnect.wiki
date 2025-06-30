@@ -69,6 +69,12 @@ Das gleiche Verfahren, wie bei Schritt 3a jetzt für den 2. Block der in der Mig
 
 **WICHTIG:** Die Migration kann ein paar Sekunden oder auch ein paar Minuten dauern. Es findet während der Migration keine Information über den Fortschritt statt. Bitte keine weiteren Aktionen starten, sondern warten, bis in den Benachrichtigungen eine weitere neue Nachricht auftaucht. Die Nachricht informiert darüber, dass die Migration abgschlossen ist und wie viele Sensoren migriert wurden.
 
+## Datenbankmigration abgeschlossen
+
+Die Datenbankmigration der alten Sensoren auf die neuen Sensoren ist jetzt abgeschlossen. Im System sind allerdings noch beide Gruppen von 
+Sensoren aktiv und einige andere Umstellungen, die nur manuell erfolgen können fehlen noch. Die sind im nächsten Wiki Kapitel
+
+["A.2 Migrationsnacharbeiten"](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten)
 
 
 
