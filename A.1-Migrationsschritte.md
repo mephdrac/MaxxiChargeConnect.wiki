@@ -84,7 +84,7 @@ Wenn die Anzahl der migrierten Sensoren in den Meldungen nicht mit der Anzahl zu
 
 im Homeassistant Verzeichnis überprüfen. Der Migrationsservice dokumentiert dort im Detail welche Sensoren, welche Datenbankeinträge migriert worden sind und es sollte feststellbar sein, bei welchem Sensor die Migration nicht funktioniert hat, oder sogar komplett abgebrochen ist.
 
-**Wichtig:** Wenn Problem im Log auftauchen, bitte aufgrund der Infos im Log versuchen, die Problemauslöser zu verstehen und herauszufinden wie dieser beseitigt werden kann. Da nicht klar ist, ob die Migration nach Beseitigung des Auslösern ohne Datenverlust und weitere Probleme neu gestartet werden kann ist die empfohlene Vorgehensweise wie folgt:
+**Wichtig:** Wenn Problem im Log auftauchen, bitte aufgrund der Infos im Log versuchen, die Problemauslöser zu verstehen und herauszufinden, wie diese beseitigt werden können. Da nicht klar ist, ob die Migration nach Beseitigung des Auslösern ohne Datenverlust und weitere Probleme neu gestartet werden kann, ist die empfohlene Vorgehensweise wie folgt:
 
 1. Verstehen was der Problemauslöser ist - Beseitigung ausprobieren.
 2. Das vor der Migration erstellte Backup wieder einspielen
