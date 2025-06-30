@@ -80,7 +80,7 @@ Sensoren aktiv und einige andere Umstellungen, die nur manuell erfolgen können 
 
 Wenn die Anzahl der migrierten Sensoren in den Meldungen nicht mit der Anzahl zu migrierender Sensoren übereinstimmt, oder die Migration auch nach längerem Warten nicht abgeschlossen ist und die o.g. Erfolgsmeldung(en) nicht in den Benachrichtigungen auftaucht, bitte per Editor die Log-Datei:
 
-```home-assisant.log``` 
+```home-assistant.log``` 
 
 im Homeassistant Verzeichnis überprüfen. Der Migrationsservice dokumentiert dort im Detail welche Sensoren, welche Datenbankeinträge migriert worden sind und es sollte feststellbar sein, bei welchem Sensor die Migration nicht funktioniert hat, oder sogar komplett abgebrochen ist.
 
