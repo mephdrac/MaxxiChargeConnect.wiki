@@ -78,7 +78,7 @@ Abhängig davon welche Teile von
 
 https://github.com/Joern-R/maxxicharge-local-ha
 
-Ihr in Eurem System umgesetzt habt, gibt es kleinere Unterschiede bei den Migrationsschritten. Um die Varianten in den nachfolgenden Schritten zu berücksichtigen, werden nachfolgend die zwei häufigsten Szenarien für das Quellsystem definiert:
+Um die Varianten in den nachfolgenden Schritten zu berücksichtigen, werden nachfolgend die zwei häufigsten Szenarien für das Quellsystem definiert:
 
 ### Quellszenario A
 
@@ -97,13 +97,14 @@ In diesem Szenario sind alle Abschnitte der HA Integration umgesetzt - Details h
 https://github.com/Joern-R/maxxicharge-local-ha
 
 D.h. es werden die Maxxicharge API Daten in HA empfangen, die Konfigurationwerte werden aus "maxxi.local" ausgelesen und es gibt Aktionen, um einige
-steuerungsrelevante Werte über auch von "maxxi.local" genutzte Schnittstelle zu ändern. 
+steuerungsrelevante Werte über auch von "maxxi.local" genutzte Schnittstelle zu ändern.
 
 ### Quellszenarien und MaxxiChargeConnect
 
 Der von MaxxiChargeConnect bereitgestellte Funktionsumfang entspricht dem **Quellszenario B**. Bei der Migration liegt der Schwerpunkt allerdings auf 
 der Historie von Verbrauchswerten. Es werden z.B. werden keine Automatisierungensaktionen zum Setzen von Konfigurationswerten angepasst.
 
+**Hinweis:** Sofern es bei der Migration für eines der Szenarien Besonderheiten zu beachten gibt, werden diese explizit genannt. Ansonsten funktioniert die Migration für beide Szenarien identisch.
 
 
 
