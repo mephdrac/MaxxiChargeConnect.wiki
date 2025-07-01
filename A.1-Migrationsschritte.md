@@ -2,7 +2,7 @@
 
 Wer hier startet, hat die Wiki-Seite 
 
-https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.-Migration-von-Sensoren
+[A. Migration von Sensoren](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.-Migration-von-Sensoren)
 
 gelesen, verstanden, akzeptiert den Haftungsauschluss und hat ein funktionsfähiges Backup seiner HA Installation erstellt, heruntergeladen und getestet.
 
@@ -26,6 +26,8 @@ Es erscheint folgende Eingabefeld:
 ### Wichtig:
 
 Dort dann die Felder entsprechend der Dokumentation ausfüllen. Um die Migration durchführen zu können, muss das Feld "Migrationssensoren erkennen" aktiviert sein !
+
+**HINWEIS:** Der von Euch eingegebene "Name des Gerätes", wird allen neuen Sensornamen als Präfix vorangestellt. Damit es später einfacher ist, die "alten" Sensoren von durch MaxxiChargeConnect erzeugten neuen Sensoren zu unterscheiden, wird empfohlen, hier **NICHT** Maxxicharge1 o.ä. zu verwenden (da dies ja das Präfix der .yaml basierten Sensoren ist.
  
 ![Integration](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_2.png)
 
@@ -39,7 +41,7 @@ Zusätzlich wird die Liste der migrierbaren Sensoren erzeugt und in den Benachri
 
 Wenn alles geklappt hat, findet sich in den Benachrichtigungen eine zweiteilige Liste von Sensoren (jeweils Paar "old_sensor" und "new_sensor"). Im ersten Teil der Liste finden sich die "Riemann Summensensoren" für die Migration, im zweiten Teil der Liste die übrigen Sensore. Wenn ein Sensor nicht erkannt wurde, kann da auch als Text stehen, dass Quell- oder Zielsensor noch selbst einzutragen ist. Dann wurde bei dem .yaml Template Sensoren entweder die Unique_Ids geändert, oder es sind weitere Sensoren gefunden worden, die bisher nicht bekannt waren. Dann bitte selbst durchschauen, und entsprechenden Sensorpaare für die Migration raussuchen.
 
-In der .yaml Template "Standardinstallation" wurden in den Tests immer alle relevanten Sensoren gefunden. Ist dies der Fall, kann direkt mit den gefundenen Sensoren weitergemacht werden.
+In Installationen mit unveränderten .yaml Templates wurden in den Tests immer alle relevanten Sensoren gefunden. Ist dies der Fall, kann direkt mit den gefundenen Sensoren weitergemacht werden.
 
 **Hinweis:** Es wird hier bewusst keine Liste der Sensoren eingefügt. Nur die automatischen gefundenen und ggf. manuell angepassten Sensoren aus Eurer konkreten Installation dürfen dem Migrationsservice übergeben werden. 
 
@@ -53,7 +55,7 @@ Danach sieht es wie folgt aus:
 
 ![Migration Vorbereitung](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_3.png)
 
-Jetzt das Feld "Sensor-Mapping" "ankreuzen" und denAbschnitt der Riemann Sensoren aus der Benachrichtigung kopieren.
+Jetzt das Feld "Sensor-Mapping" "ankreuzen" und den Abschnitt der Riemann Sensoren aus der Benachrichtigung kopieren.
 
 ![Migration Vorbereitung](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_4.png)
 
@@ -77,7 +79,7 @@ Sinnvollerweise schaut man jetzt noch ins Homeassistant Log, ob dort irgendwelch
 
 Wenn dort keine Fehler gelistet sind, ist der erste Abschnitt erledigt. Die Datenbankmigration der alten Sensoren auf die neuen Sensoren ist jetzt abgeschlossen. Im System sind allerdings noch beide Gruppen von Sensoren aktiv und einige andere Umstellungen, die nur manuell erfolgen können, fehlen noch. Diese finden auf der Wiki Seite:
 
-[https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten)
+[A.2 Migrationsnacharbeiten](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten)
 
 ## Problembehandlung
 
