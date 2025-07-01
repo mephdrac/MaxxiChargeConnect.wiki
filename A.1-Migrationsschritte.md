@@ -37,7 +37,34 @@ Das Gerät wurde mit ALLEN in der Integration verfügbaren Sensoren angelegt. Un
 
 Zusätzlich wird die Liste der migrierbaren Sensoren erzeugt und in den Benachrichtigungen angezeigt. Daher bitte unbedingt warten, bis diese Liste auftaucht, bevor der nächste Schritt ausgeführt werden kann.
 
-## Schritt 3 - Sensoren migrieren
+## Schritt 3 - "Sensoren aus Configuration.yaml" entfernen
+
+Damit die .yaml basierten Sensoren bei einem Neustart von HA nicht gleich wieder angelegt werden, müssen die entsprechenden .yaml Dateien VOR dem nächsten Neustart und am besten auch vor der Migration der Daten aus der "configuration.yaml" entfernt werden.
+
+Es ist dies folgender Abschnitt:
+
+```
+################################################################################################
+# 1. Konfiguration der lokalen Integration der Maxxicharge Betriebsdaten (Offiziell)
+
+template: !include z_conf_template.yaml
+
+################################################################################################
+# 2. Konfiguration für das Auslesen der Maxxicharge Konfiguration aus dem lokalen UI (Inoffiziell)
+
+scrape: !include z_conf_scrape.yaml
+
+################################################################################################
+# 3. Konfiguration für das Ändern Maxxicharge Konfiguration mittels des lokalen UI (Inoffiziell)
+
+rest_command: !include z_conf_rest_command.yaml
+```
+
+Am einfachsten ist es den kompletten Abschnitt aus der "configuration.yaml" zu löschen. Die "z_conf.....-yaml" Dateien selbst müssen nicht gelöscht werden, da sie aber nicht mehr verwendet werden. Um keine unnötigen und unverwendeten .yaml Datein im Konfigurationsverzeichnis von HA zu haben, ist es aber sinnvoll diese ebenfalls zu löschen. 
+
+**Wichtig:** KEIN Neustart des HA Systems nach dieser Änderung an der "configuration.yaml" Datei.
+
+## Schritt 4 - Sensoren migrieren
 
 Wenn alles geklappt hat, findet sich in den Benachrichtigungen eine zweiteilige Liste von Sensoren (jeweils Paar "old_sensor" und "new_sensor"). Im ersten Teil der Liste finden sich die "Riemann Summensensoren" für die Migration, im zweiten Teil der Liste die übrigen Sensore. Wenn ein Sensor nicht erkannt wurde, kann da auch als Text stehen, dass Quell- oder Zielsensor noch selbst einzutragen ist. Dann wurde bei dem .yaml Template Sensoren entweder die Unique_Ids geändert, oder es sind weitere Sensoren gefunden worden, die bisher nicht bekannt waren. Dann bitte selbst durchschauen, und entsprechenden Sensorpaare für die Migration raussuchen.
 
@@ -45,7 +72,7 @@ In Installationen mit unveränderten .yaml Templates wurden in den Tests immer a
 
 **Hinweis:** Es wird hier bewusst keine Liste der Sensoren eingefügt. Nur die automatischen gefundenen und ggf. manuell angepassten Sensoren aus Eurer konkreten Installation dürfen dem Migrationsservice übergeben werden. 
 
-### Schritt 3a - Riemann Sensoren migrieren
+### Schritt 4a - Riemann Sensoren migrieren
 
 Die Migration erfolgt mittels Service/Aktion "maxxi_charge_connect.migration_von_yaml_konfiguration". Dazu im Menü:
 
@@ -65,7 +92,7 @@ Am Ende "AKTION AUSFÜHREN" drücken und WARTEN !
 
 ![Migration Schritt 1 fertig](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_5.png)
 
-### Schritt 3b - Die anderen Sensoren migrieren 
+### Schritt 4b - Die anderen Sensoren migrieren 
 
 Das gleiche Verfahren, wie bei Schritt 3a jetzt für den 2. Block der in der Migrationsbenachrichtigung aufgeführten Sensoren ausführen. 
 
