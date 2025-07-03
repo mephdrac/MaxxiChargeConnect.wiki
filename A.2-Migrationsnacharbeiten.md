@@ -8,3 +8,34 @@ gelesen, die Schritte abgearbeitet, es gab keine Fehler im Log und die gewünsch
 ## Ziel
 Diese Seite beschreibt, welche Schritte (sinnvollerweise) nach der Datenbankmigration der .yaml Template Sensoren auf die MaxxiChargeConnect Sensoren noch durchgeführt werden sollten, um die "alten" Sensoren endgültig zu de-aktivieren, das Energie Dashboard auf die neuen Sensoren umzustellen und die Aktualisierung der neuen Sensoren (per Webhook) zu aktivieren.
 
+## Schritt 1 - HA Runterfahren und Neu Starten
+Da die Konfiguration der alten .yaml Sensoren bereits vor der Migration aus der Konfiguration entfernt worden sein sollte (ohne Neustart von HA), kann jetzt der Neustart erfolgen. Empfehlung - HA komplett runterfahren und neu starten. Dann wird auch die Datenbank einmal runtergefahren und es kann nicht zu irgendwelchen "Cache"-Problemen kommen.
+
+**Hinweis:** Nach dem Neustart erscheint evtl. eine Nachricht, in der die "Riemann-Sensoren" zur Migration angeboten werden. Diese Nachricht einfach ignorieren und bei Schritt 2 weitermachen.
+
+## Schritt 2 - Alte Riemann Sensoren manuell löschen.
+Die alten Riemann Sensoren mussten in der .yaml Lösung manuell angelegt und konfiguriert werden. Nach der Migration werden diese nicht mehr gebraucht. MaxxiChargeConnect bringt neue Riemann Sensoren mit und die Daten wurden bei der Migration bereits auf die neuen Sensoren kopiert.
+
+```Einstellungen -> Geräte & Dienste -> "Tab" Helfer```
+
+Dort finden sich die fünf Riemannsensoren - Sensortyp "Integralsensor" mit den Namen:
+- sensor.maxxicharge1_batterie_entladen_kwh
+- sensor.maxxicharge1_batterie_laden_kwh
+- sensor.maxxicharge1_e_zaehler_netzbezug_kwh
+- sensor.maxxicharge1_e_zaehler_netzeinspeisung_kwh
+- sensor.maxxicharge1_pv_leistung_kwh
+
+Diese jeweils auswählen und löschen.
+
+**Hinweis:** Es gibt noch weitere Helfersensoren, die für die Trennung von Batterie Laden/Entladen und Netzbezug/Netzeinspeisung über die .yaml Konfiguration "z_conf_sensor.yaml" angelegt werden konnten. Der .yaml Code für diese Sensoren in der Datei wurde bei der Migration automatisch an die neuen Quellsensoren angepasst. Am Ende wird noch beschrieben, wie man auch diese Sensoren löschen kann - notwendig ist es aber nicht.
+
+## Schritt 3 - HA nochmal neu starten
+Es ist kein komplettes Herunterfahren notwendig. Aber eine Neustart, nicht nur das Neueinlesen der .yaml Dateien.
+
+## Schritt 4 - 
+
+
+
+
+
+
