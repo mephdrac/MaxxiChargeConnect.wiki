@@ -48,7 +48,32 @@ Integration - daher taucht eine Meldung über zwei notwendige Reparaturen auf. D
 
 ## Schritt 6 - Energie Dashboard Konfiguration anpassen.
 
-manuell auf die neuen "*_gesamt" Riemann Sensoren umstellen.
+WIP: Manuell auf die neuen "*_gesamt" Riemann Sensoren umstellen.
+
+## Schritt 7 - HA nochmal neu starten
+Es ist kein komplettes Herunterfahren notwendig. Aber eine Neustart, nicht nur das Neueinlesen der .yaml Dateien.
+
+## Schritt 8 - Datenversorgung durch die CCU wieder aktivieren
+WIP: maxxi.local - Lokalen Server auf "Ja" stellen - sicherstellen, das die Webhook ID passt
+
+## Schritt 9 (optional) - Doppelte Sensoren (aus der .yaml) Integration entfernen
+
+Die MaxxiChargeConnect Integration stellt automatisch getrennte Sensoren für das Laden/Entladen der Batterie, sowie für Netzeinspeisung/Bezug zur Verfügung. Die entsprechenden Maxxicharge1_* Sensoren der .yaml Lösung sind damit obsolet und können (sofern sie nicht noch irgendwo anders verwendet werden) durch Anpassung der "configuration.yaml" und nach einem erfolgten Neustart manuell gelöscht werden.
+	
+Besonderheit: Der "Code" der "z_conf_sensor.yaml" wurde bei der Migration automatisch an die neuen Quellsensoren angepasst. D.h. die Sensoren funktionieren korrekt weiter. 
+
+Das .yaml File ist (wenn der Namensvorschlag aus dem Wiki benutzt wurde) ```z_conf_sensor.yaml```
+
+In der "configuration.yaml" entsprechend:
+```	
+################################################################################################
+# Systemweite Sensoren
+
+sensor: !include z_conf_sensor.yaml
+````
+
+
+
 
 
 
