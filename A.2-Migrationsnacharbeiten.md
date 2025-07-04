@@ -1,7 +1,6 @@
 Wer hier angekommen ist, hat die Wiki-Seite
 
-[https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.1-Migrationsschritte
-](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.1-Migrationsschritte)
+[A.1-Migrationsschritte](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.1-Migrationsschritte)
 
 gelesen, die Schritte abgearbeitet, es gab keine Fehler im Log und die gewünschten Sensoren wurden migriert.
 
@@ -46,9 +45,17 @@ In der Liste werden die betroffenen Sensoren angezeigt, wobei auch neue angelegt
 Zwei der der neuen Sensoren (minimale Akkuladung) und (maximale Akkuladung) sind bei MaxxiChargeConnect anders definiert, als in der .yaml 
 Integration - daher taucht eine Meldung über zwei notwendige Reparaturen auf. Diese einfach ausführen. Damit werden die wohl nur selten benötigten Langzeitstatistiken für die Sensoren, die ja nur zur Einstellung von Konfigurationswerten dienen, gelöscht. Und die Problemmeldung ist behoben.
 
+![Reparatur](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_6.png)
+
 ## Schritt 6 - Energie Dashboard Konfiguration anpassen.
 
-WIP: Manuell auf die neuen "*_gesamt" Riemann Sensoren umstellen.
+Ruft man die Energie Dashboard Konfiguration auf, so erscheinen entsprechende Fehlermeldungen zu den nicht mehr vorhandenen Riemann Integral Sensoren:
+
+![Dashboard-Alt](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_7.png)
+
+Hier die Sensoren durch die neuen Integralsensoren aus der MaxxiChargeConnect Integration ersetzen:
+
+![Dashboard-Neu](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/MC_HA_MIG_8.png)
 
 ## Schritt 7 - HA nochmal neu starten
 Es ist kein komplettes Herunterfahren notwendig. Aber eine Neustart, nicht nur das Neueinlesen der .yaml Dateien.
