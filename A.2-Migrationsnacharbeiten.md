@@ -32,14 +32,14 @@ Diese jeweils auswählen und löschen.
 ## Schritt 3 - HA nochmal neu starten
 Es ist kein komplettes Herunterfahren notwendig. Aber eine Neustart, nicht nur das Neueinlesen der .yaml Dateien.
 
-## Schritt 4 - Daten der gelöschten Sensoren bereinigen
-In den HA Statistiken existieren noch Rest-Artefakte der ursprünglichen Daten. Diese sollten sinnvollerweise auch entfernt werden. Dazu
+## Schritt 4 - Daten der gelöschten Sensoren bereinigen (sofern vorhanden)
+In den HA Statistiken existieren in manchen Fällen noch Rest-Artefakte der ursprünglichen Daten. Diese sollten sinnvollerweise auch entfernt werden. Dazu
 
 ```Entwicklerwerkzeuge -> Tab "Statistik" ``` aufrufen.
 
 In der Liste werden die betroffenen Sensoren angezeigt, wobei auch neue angelegte Sensoren in der Liste auftauchen, da die Datenversorgung noch nicht wieder eingeschaltet worden sind. 
 
-**ACHTUNG:** Nicht "Fehler" bei den neuen Sensoren "Beheben" und die Daten löschen. Diese sind in der Liste, da sich keinen gültigen Status haben. Deshalb beim Anlegen der Integration der der Tipp einen anderen Gerätenamem als "Maxxicharge1" zu wählen, um alte und neue Sensoren leicht unterscheiden zu können.
+**ACHTUNG:** Nicht "Fehler" bei den neuen Sensoren "Beheben" und die Daten löschen. Diese sind in der Liste, da sich keinen gültigen Status haben. Deshalb beim Anlegen der Integration der Tipp einen anderen Gerätenamem als "Maxxicharge1" zu wählen, um alte und neue Sensoren leicht unterscheiden zu können.
 
 ## Schritt 5 - Reparaturen ausführen 
 
