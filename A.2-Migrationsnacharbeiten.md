@@ -43,7 +43,7 @@ In der Liste werden die betroffenen Sensoren angezeigt, wobei auch neue angelegt
 
 ## Schritt 5 - Reparaturen ausführen 
 
-Zwei der der neuen Sensoren (minimale Akkuladung) und (maxximale Akkuladung) sind bei MaxxiChargeConnect anders definiert, als in der .yaml 
+Zwei der der neuen Sensoren (minimale Akkuladung) und (maximale Akkuladung) sind bei MaxxiChargeConnect anders definiert, als in der .yaml 
 Integration - daher taucht eine Meldung über zwei notwendige Reparaturen auf. Diese einfach ausführen. Damit werden die wohl nur selten benötigten Langzeitstatistiken für die Sensoren, die ja nur zur Einstellung von Konfigurationswerten dienen, gelöscht. Und die Problemmeldung ist behoben.
 
 ## Schritt 6 - Energie Dashboard Konfiguration anpassen.
