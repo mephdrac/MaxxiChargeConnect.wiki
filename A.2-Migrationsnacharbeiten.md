@@ -33,7 +33,7 @@ Diese jeweils auswählen und löschen.
 Es ist kein komplettes Herunterfahren notwendig. Aber eine Neustart, nicht nur das Neueinlesen der .yaml Dateien.
 
 ## Schritt 4 - Daten der gelöschten Sensoren bereinigen
-In den HA Statistiken werden existieren noch Rest-Artefakte der ursprünglichen Daten. Diese sollten sinnvollerweise auch entfernt werden. Dazu
+In den HA Statistiken existieren noch Rest-Artefakte der ursprünglichen Daten. Diese sollten sinnvollerweise auch entfernt werden. Dazu
 
 ```Entwicklerwerkzeuge -> Tab "Statistik" ``` aufrufen.
 
