@@ -106,6 +106,10 @@ der Historie von Verbrauchswerten. Es werden z.B. werden keine Automatisierungen
 
 **Hinweis:** Sofern es bei der Migration für eines der Szenarien Besonderheiten zu beachten gibt, werden diese explizit genannt. Ansonsten funktioniert die Migration für beide Szenarien identisch.
 
+## Los geht's
+
+[A.1 Migrationsschritte](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.1-Migrationsschritte)
+
 
 
 
