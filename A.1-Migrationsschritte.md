@@ -17,7 +17,9 @@ http://maxxi.local -> "Lokalen Server nutzen" auf "Nein" stellen.
 
 In HA muss die MaxxiChargeConnect Integration hinzugefügt werden. Dazu im Menü
 
-```Einstellungen -> Geräte & Dienste -> "Tab" Integration"``` aufrufen. Dann unten rechts blauer Button "+ INTEGRATION HINZUFUEGEN" drücken und in der Liste nach "MaxxiChargeConnect" suchen.
+```Einstellungen -> Geräte & Dienste -> "Tab" Integration"``` aufrufen. 
+
+Dann unten rechts blauer Button "+ INTEGRATION HINZUFUEGEN" drücken und in der Liste nach "MaxxiChargeConnect" suchen.
 
 Es erscheint folgende Eingabefeld:
 
