@@ -61,7 +61,15 @@ Hier die Sensoren durch die neuen Integralsensoren aus der MaxxiChargeConnect In
 Es ist kein komplettes Herunterfahren notwendig. Aber eine Neustart, nicht nur das Neueinlesen der .yaml Dateien.
 
 ## Schritt 8 - Datenversorgung durch die CCU wieder aktivieren
-WIP: maxxi.local - Lokalen Server auf "Ja" stellen - sicherstellen, das die Webhook ID passt
+Die Migration und Nacharbeiten sind jetzt soweit abgeschlossen. Die Datenversorgung durch das Maxxicharge API kann wieder
+aktiviert werden. 
+
+Dazu auf "maxxi.local" - Lokalen Server auf "Ja" stellen. 
+
+**Tipps:** Wenn es nicht funktioniert (es kommen keine neuen Daten an):
+
+- Diee Log Datei in HA auf Fehler prüfen.
+- Sicherstellen, dass die in MaxxiChargeConnect eingestellte WebhookID identisch mit der WebhookID in der API-Route ist, die auf "maxxi.local" eingestellt ist.
 
 ## Schritt 9 (optional) - Doppelte Sensoren (aus der .yaml) Integration entfernen
 
