@@ -43,7 +43,7 @@ Zusätzlich wird die Liste der migrierbaren Sensoren erzeugt und in den Benachri
 
 #### Problem - Keine Liste der zu migrierenden Sensoren, obwohl die "unique_id"s mit mit denen der .yaml Integration übereinstimmen. 
 
-Es wurde festgestellt, dass in einigen Fällen das Auslesen der Sensoren von "maxxi.local" über die angegebene IP-Adresse bei der Konfiguration der Integration nicht funktioniert. Das liegt in der Regel an der Firmware/CCU, die auf die Aufrufe zum Auslesen der Daten in manchen, nicht reproduzierbaren Fällen nicht reagiert. (Da die Technik keine offizielles Maxxicharge API verwendet gibt's da auch keinen Grund zur Beschwerde.)
+Es wurde festgestellt, dass in einigen Fällen das Auslesen der Sensoren von "maxxi.local" über die angegebene IP-Adresse bei der Konfiguration der Integration nicht funktioniert. Das liegt anscheinend "irgendwie" an der Firmware/CCU, die auf die Aufrufe zum Auslesen der Daten in manchen, nicht reproduzierbaren Fällen, nicht reagiert. (Da die Technik keine offizielles Maxxicharge API verwendet, gibt's da auch keinen Grund zur Beschwerde.)
 
 **Lösungsansätze die funktioniert haben:**
 1. Das Ganze zu einem anderen Zeitpunkt (1-2 Stunden später) nochmal versuchen. Nicht korrekt erzeugte Integrationen von MaxxiChargeConnect vorher löschen.
