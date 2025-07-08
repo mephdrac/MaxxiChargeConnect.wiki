@@ -39,6 +39,17 @@ Das Gerät wurde mit ALLEN in der Integration verfügbaren Sensoren angelegt. Un
 
 Zusätzlich wird die Liste der migrierbaren Sensoren erzeugt und in den Benachrichtigungen angezeigt. Daher bitte unbedingt warten, bis diese Liste auftaucht, bevor der nächste Schritt ausgeführt werden kann.
 
+### Bei Problemen in Schritt 2:
+
+#### Problem - Keine Liste der zu migrierenden Sensoren, obwohl die "unique_id"s mit mit denen der .yaml Integration übereinstimmen. 
+
+Es wurde festgestellt, dass in einigen Fällen das Auslesen der Sensoren von "maxxi.local" über die angegebene IP-Adresse bei der Konfiguration der Integration nicht funktioniert. Das liegt in der Regel an der Firmware/CCU, die auf die Aufrufe zum Auslesen der Daten in manchen, nicht reproduzierbaren Fällen nicht reagiert. (Da die Technik keine offizielles Maxxicharge API verwendet gibt's da auch keinen Grund zur Beschwerde.)
+
+**Lösungsansätze die funktioniert haben:**
+1. Das Ganze zu einem anderen Zeitpunkt (1-2 Stunden später) nochmal versuchen. Nicht korrekt erzeugte Integrationen von MaxxiChargeConnect vorher löschen.
+2. Die Integration erstmal ohne Angabe der CCU IP-Adresse erzeugen. Dann wird nicht versucht, die "maxxi.local" Daten zu lesen. Die IP-Adresse kann nach erfolgreicher Migration der Daten auch nachträglich noch hinzugefügt werden. 
+
+
 ## Schritt 3 - "Sensoren aus Configuration.yaml" entfernen
 
 Damit die .yaml basierten Sensoren bei einem Neustart von HA nicht gleich wieder angelegt werden, müssen die entsprechenden .yaml Dateien VOR dem nächsten Neustart und am besten auch vor der Migration der Daten aus der "configuration.yaml" entfernt werden.
