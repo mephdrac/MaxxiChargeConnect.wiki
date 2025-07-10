@@ -107,34 +107,34 @@ Am Ende "AKTION AUSFÜHREN" drücken und WARTEN !
 
 ### Schritt 4b - Die anderen Sensoren migrieren 
 
-Das gleiche Verfahren, wie bei Schritt 3a jetzt für den 2. Block der in der Migrationsbenachrichtigung aufgeführten Sensoren ausführen. 
+Das gleiche Verfahren, wie bei Schritt 4a jetzt für den 2. Block der in der Migrationsbenachrichtigung aufgeführten Sensoren ausführen. 
 
 **WICHTIG:** Die Migration kann ein paar Sekunden oder auch ein paar Minuten dauern. Es findet während der Migration keine Information über den Fortschritt statt. Bitte keine weiteren Aktionen starten, sondern warten, bis in den Benachrichtigungen eine weitere neue Nachricht auftaucht. Die Nachricht informiert darüber, dass die Migration abgschlossen ist und wie viele Sensoren migriert wurden.
 
 ## Datenbankmigration abgeschlossen
 
-Sinnvollerweise schaut man jetzt noch ins Homeassistant Log, ob dort irgendwelche Fehler dokumentiert sind.
+Wenn es keine Probleme gibt, weitermachen. Wer technisch etwas affiner ist, auch noch ins Log schauen, ob dort für die Integration irgendwelche Fehler dokumentiert sind:
 
-```home-assistant.log``` 
+```Einstellungen -> System -> Protokolle``` 
 
-Wenn dort keine Fehler gelistet sind, ist der erste Abschnitt erledigt. Die Datenbankmigration der alten Sensoren auf die neuen Sensoren ist jetzt abgeschlossen. Im System sind allerdings noch beide Gruppen von Sensoren aktiv und einige andere Umstellungen, die nur manuell erfolgen können, fehlen noch. Diese finden auf der Wiki Seite:
+Wenn dort keine Fehler zur Integration gelistet sind, ist der erste Abschnitt erledigt. Die Datenbankmigration der alten Sensoren auf die neuen Sensoren ist jetzt abgeschlossen. Im System sind allerdings noch beide Gruppen von Sensoren aktiv und einige andere Umstellungen, die nur manuell erfolgen können, fehlen noch. Diese finden auf der Wiki Seite:
 
 [A.2 Migrationsnacharbeiten](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.2-Migrationsnacharbeiten)
 
 ## Problembehandlung
 
-Wenn die Anzahl der migrierten Sensoren in den Meldungen nicht mit der Anzahl zu migrierender Sensoren übereinstimmt, oder die Migration auch nach längerem Warten nicht abgeschlossen ist und die o.g. Erfolgsmeldung(en) nicht in den Benachrichtigungen auftaucht, bitte per Editor die Log-Datei:
+Wenn die Anzahl der migrierten Sensoren in den Meldungen nicht mit der Anzahl zu migrierender Sensoren übereinstimmt, oder die Migration auch nach längerem Warten nicht abgeschlossen ist und die o.g. Erfolgsmeldung(en) nicht in den Benachrichtigungen auftaucht, bitte die Logs checken:
 
-```home-assistant.log``` 
+```Einstellungen -> System -> Protokolle```
 
-im Homeassistant Verzeichnis überprüfen. Der Migrationsservice dokumentiert dort im Detail welche Sensoren, welche Datenbankeinträge migriert worden sind und es sollte feststellbar sein, bei welchem Sensor die Migration nicht funktioniert hat, oder sogar komplett abgebrochen ist.
+Der Migrationsservice dokumentiert dort im Detail welche Sensoren, welche Datenbankeinträge migriert worden sind und es sollte feststellbar sein, bei welchem Sensor die Migration nicht funktioniert hat, oder sogar komplett abgebrochen ist.
 
 **Wichtig:** Wenn Problem im Log auftauchen, bitte aufgrund der Infos im Log versuchen, die Problemauslöser zu verstehen und herauszufinden, wie diese beseitigt werden können. Da nicht klar ist, ob die Migration nach Beseitigung des Auslösern ohne Datenverlust und weitere Probleme neu gestartet werden kann, ist die empfohlene Vorgehensweise wie folgt:
 
 1. Verstehen was der Problemauslöser ist - Beseitigung ausprobieren.
 2. Das vor der Migration erstellte Backup wieder einspielen
 3. Den unter 1. gefundenen Problemgrund beseitigen
-4. Neues Backup erstellen und herunterladen
+4. Neues Backup (nach dem Lösung der Probleme) erstellen und herunterladen
 5. Migration von vorne durchführen
 6. Wenn alles ok ist, mit den Nacharbeiten (separate Wiki-Seite) weitermachen
 7. Wenn es wieder nicht geklappt hat, wieder bei 1. dieser Liste starten
