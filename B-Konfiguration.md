@@ -7,7 +7,7 @@ Hier werden alle Parameter für MaxxiChargeConnect beschrieben.
 ## Muss-Parameter
 
 - Name des Gerätes
-- Geräte-Nummmer
+- Geräte-Nummer
 - Webhook-ID
 
 ### Name des Gerätes
@@ -44,4 +44,19 @@ Default ist: Nein
 Nein == Es findet keine Einschränkung des Zugriffs auf den Webhook statt. Hier gelten ausschließlich die Einschränkungen, die Home Assistant vorgibt.
 Ja == Zusätzlich zu den Einschränkungen des Webhooks durch Home Assistant wird zusätzlich noch auf die IP-Adresse gefiltert. D.h. nur das Gerät mit der IP-Adresse (die unter IP-Adresse der MaxxiCharge angegeben wurde) kann auf diesen Webhook dieser Integration zugreifen.
 Wichtig: Ist "Ja" gewählt, so muss eine IP-Adresse angeben werden.
+
+## Reverse-Proxy starten?
+Default ist: Nein
+
+Nein == Es wird kein Reverse-Proxy gestartet.
+Ja == Es wird ein Reverse-Proxy auf dem Rechner, wo Homeassitant läuft gestartet, der auf dem Port 3001 lauscht.
+
+
+Der Reverse-Proxy horcht auf dem Port 3001. Es ist wichtig, dass dieser bei Homeassistant noch verfügbar ist. Ein ändern des Ports ist leider nicht möglich, da die Maxxi-CCU die Daten an den Port senden möchte.
+
+**WICHTIG**
+Es muss die richtige Gerätenummer (z.B. Maxxi-xxxxxxx-xxx) hinterlegt sein, sonst können die Daten, die empfangen werden, nicht zugeordnet werden.
+
+Damit das Empfangen von Daten auch funktioniert muss beim internen DNS (Fritzbox - wo auch immer ihr das bei Euch einstellen müsst) für maxxisun.app (geht nur http) die IP Eures Homeassistant-Rechners angeben. Denkt an evtl. Firewall regeln. Leider kann man dem Maxxigerät nicht sagen, wohin es seine Daten schicken soll.
+
 
