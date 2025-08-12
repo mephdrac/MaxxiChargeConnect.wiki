@@ -1,4 +1,4 @@
-# B. Konfiguration von MaxxiChargeConnect
+# Konfiguration von MaxxiChargeConnect
 
 ab der **Version 2.0.0** gibt es drei **Muss**-Parameter:
 
