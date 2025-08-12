@@ -39,18 +39,17 @@ Es ist ein optionales Feld, welches auch leer bleiben kann. Allerdings sind dann
 Für alle weiter führenden Sensoren ist die IP-Adresse notwendig. Und auch, wenn der Zugriff auf den bei Home Assistant für diese Integration eingerichtete Webook auf eine IP-Adresse beschränkt werden soll.
 
 ## Webhook-Zugriff einschränken
-Default ist: Nein
+**Default ist: Nein**
 
 Nein == Es findet keine Einschränkung des Zugriffs auf den Webhook statt. Hier gelten ausschließlich die Einschränkungen, die Home Assistant vorgibt.
 Ja == Zusätzlich zu den Einschränkungen des Webhooks durch Home Assistant wird zusätzlich noch auf die IP-Adresse gefiltert. D.h. nur das Gerät mit der IP-Adresse (die unter IP-Adresse der MaxxiCharge angegeben wurde) kann auf diesen Webhook dieser Integration zugreifen.
 Wichtig: Ist "Ja" gewählt, so muss eine IP-Adresse angeben werden.
 
 ## Reverse-Proxy starten?
-Default ist: Nein
+**Default ist: Nein**
 
 Nein == Es wird kein Reverse-Proxy gestartet.
 Ja == Es wird ein Reverse-Proxy auf dem Rechner, wo Homeassitant läuft gestartet, der auf dem Port 3001 lauscht.
-
 
 Der Reverse-Proxy horcht auf dem Port 3001. Es ist wichtig, dass dieser bei Homeassistant noch verfügbar ist. Ein ändern des Ports ist leider nicht möglich, da die Maxxi-CCU die Daten an den Port senden möchte.
 
@@ -59,4 +58,11 @@ Es muss die richtige Gerätenummer (z.B. Maxxi-xxxxxxx-xxx) hinterlegt sein, son
 
 Damit das Empfangen von Daten auch funktioniert muss beim internen DNS (Fritzbox - wo auch immer ihr das bei Euch einstellen müsst) für maxxisun.app (geht nur http) die IP Eures Homeassistant-Rechners angeben. Denkt an evtl. Firewall regeln. Leider kann man dem Maxxigerät nicht sagen, wohin es seine Daten schicken soll.
 
+## Weiterleiten an Maxxi-Cloud?
+**Default ist: Nein**
 
+Nein == Der Reverse-Proxy sendet keine Daten an die originale Maxxisun-Cloud (maxxisun.app).
+Ja == Der Reverse-Proxy sendet alle Daten auch an die originale Maxxisun-Cloud (maxxisun.app) weiter.
+
+**WICHTIG**
+Die Funktionalität bezieht sich auf den Reverse-Proxy. Ist dieser auf **Nein**, also nicht gestartet, so wird dieser Parameter nicht ausgewertet.
