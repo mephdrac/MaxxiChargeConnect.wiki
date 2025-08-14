@@ -54,6 +54,7 @@ Ja == Es wird ein Reverse-Proxy auf dem Rechner, wo Homeassitant läuft gestarte
 Der Reverse-Proxy horcht auf dem Port 3001. Es ist wichtig, dass dieser bei Homeassistant noch verfügbar ist. Ein ändern des Ports ist leider nicht möglich, da die Maxxi-CCU die Daten an den Port senden möchte.
 
 **WICHTIG**
+**Reverse-Proxy - funktioniert zur Zeit nur bei einem Gerät!!!**
 Es muss die richtige Gerätenummer (z.B. Maxxi-xxxxxxx-xxx) hinterlegt sein, sonst können die Daten, die empfangen werden, nicht zugeordnet werden.
 
 Damit das Empfangen von Daten auch funktioniert muss beim internen DNS (Fritzbox - wo auch immer ihr das bei Euch einstellen müsst) für maxxisun.app (geht nur http) die IP Eures Homeassistant-Rechners angeben. Denkt an evtl. Firewall regeln. Leider kann man dem Maxxigerät nicht sagen, wohin es seine Daten schicken soll.
