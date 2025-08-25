@@ -26,7 +26,7 @@ Nachteile
 - Wenn Weiterleitung an die Cloud gewünscht ist muss es möglich sein einen externen Server 8.8.8.8 zu erreichen.
 
 ---
-#Konfiguration
+# Konfiguration
 
 ## 1. Abfangen der Daten, die an die Maxxi-Cloud gehen
 Das bedeutet, dass die Maxxi-CCU denkt, sie sendet die Daten noch immer an die Cloud, doch tatsächlich werden diese zunächst an den sog. "Reverse-Proxy" der Integration MaxxiChargeConnect auf dem Homeassistand Server gesendet. Alle Messdaten werden hieraus genommen und in HA visualisiert, danach werden diese Daten an die echte Maxxisun-Cloud weitergeleitet, sofern dies gewünscht ist.
