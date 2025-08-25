@@ -29,3 +29,6 @@ http://DEIN_HOMEASSISTANT:PORT/api/webhook/WEBHOOK_ID
 weitere [Infos](https://github.com/mephdrac/MaxxiChargeConnect/wiki/B.2.1-Maxxi%E2%80%90CCU-(maxxi.local)-%E2%80%90-Konfiguration)
 
 ---
+# 3. Du gehst in MaxxiChargeConnect und Klickst auf "Gerät hinzufügen"
+Dann hier weiter https://github.com/mephdrac/MaxxiChargeConnect/wiki/B.2.2-MaxxiChargeConnect-konfigurieren
+
