@@ -24,7 +24,11 @@ Hier muss, wenn "Cloudservce" auf "Nein" und "Lokalen Server nutzen?" auf "Ja" s
 
 Dort steht dann folgenden:
 
-`http://**dein_homeassistant**:8123/api/webhook/**webhook_id**`
+`http://DEIN_HOMEASSISTANT:PORT/api/webhook/WEBHOOK_ID`
+
+**DEIN_HOMEASSISTANT** == Ist die IP oder der Name des Rechners auf dem Homeassistant installiert ist.
+**PORT** == der Standardport von Homeassistant lautet **8123**
+**WEBHOOK_ID" == Freier Text ohne Leerzeichen. Dieser sollten aber kurz und vor allem eindeutig sein, d.h. wenn mehrere CCUs existieren muss jeder eine ander Webhook_id bekommen.
 
 
 
