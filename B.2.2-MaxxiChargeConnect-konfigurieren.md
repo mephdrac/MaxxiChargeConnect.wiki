@@ -51,6 +51,8 @@ Der Reverse-Proxy horcht auf dem Port 3001. Es ist wichtig, dass dieser bei Home
 # Daten teilen & abrufen
 Steuert, welche Daten zur Cloud gehen oder von dort abgerufen werden.
 
+![Konfiguration Schritt 2](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/config2.png)
+
 ## Messdaten and die Maxxisun-Cloud senden?
 Default ist **Nein**
 
