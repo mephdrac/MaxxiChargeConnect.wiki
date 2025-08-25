@@ -11,7 +11,7 @@ Ich ein frei wählbarer Text. Diese Name wird als Titel in Homeassistant für da
 ## Geräte-ID (z.B. Maxxi-xxxxxx-xxx)
 Hier wird die eindeutige Maxxisun Geräte ID hinterleg, z.B. Maxxi-3D6835-279. Wichtig, dies muss die echte ID des Gerätes sein. Diese steht i.d.R. auf der CCU (Aufkleber). Dies ist vor allem wichtig, wenn Daten an die Cloud gesendet werden, da hierüber die Identifikation abläuft.
 
-## WebhD
+## Webhook-ID
 Ist ein freiwählbarer Text (ohne Leerzeichen) - dies ist die ID, ich die in der IP-Route auf **maxxi.local** eingestellt wird. Diese ID ist auch zu vergeben, wenn die variante **"Abfangen der Daten, die an die Maxxi-Cloud gehen"** verwendet wird. Obwohl, keine API-Route hinterlegt wird unter **maxxi.local**.
 
 ---
@@ -33,3 +33,14 @@ Default ist: **Nein**
 ## Migrations-Sensoren erkennen?
 
 ## Home Assistant übernimmt die Cloud-Funktion?
+
+Default ist: **Nein**
+
+- Nein == Es wird kein sog. Reverse-Proxy gestartet. 
+- Ja == Es wird ein sog. Reverse-Proxy auf dem Rechner, wo Homeassitant läuft gestartet, der auf dem **Port 3001** lauscht.
+
+Der Reverse-Proxy horcht auf dem Port 3001. Es ist wichtig, dass dieser bei Homeassistant noch verfügbar ist. Ein ändern des Ports ist leider nicht möglich, da die Maxxi-CCU die Daten an den Port senden möchte.
+
+**WICHTIG** Es muss die **richtige** Gerätenummer (z.B. **Maxxi-xxxxxxx-xxx**) hinterlegt sein, sonst können die Daten, die empfangen werden, nicht zugeordnet werden.
+
+---
