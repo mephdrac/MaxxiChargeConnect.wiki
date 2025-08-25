@@ -11,9 +11,9 @@ Ich ein frei wählbarer Text. Diese Name wird als Titel in Homeassistant für da
 ## Geräte-ID (z.B. Maxxi-xxxxxx-xxx)
 Hier wird die eindeutige Maxxisun Geräte ID hinterleg, z.B. Maxxi-3D6835-279. Wichtig, dies muss die echte ID des Gerätes sein. Diese steht i.d.R. auf der CCU (Aufkleber). Dies ist vor allem wichtig, wenn Daten an die Cloud gesendet werden, da hierüber die Identifikation abläuft.
 
-## Webhook-ID
+## WebhD
+Ist ein freiwählbarer Text (ohne Leerzeichen) - dies ist die ID, ich die in der IP-Route auf **maxxi.local** eingestellt wird. Diese ID ist auch zu vergeben, wenn die variante **"Abfangen der Daten, die an die Maxxi-Cloud gehen"** verwendet wird. Obwohl, keine API-Route hinterlegt wird unter **maxxi.local**.
 
-Ist ein freiwählbarer Text (ohne Leerzeichen) - dies ist die ID, ich die in der IP-Route auf **maxxi.local** eingestellt wird. Diese ID ist auch zu vergeben, wenn die variante **"Abfangen der Daten, die an die Maxxi-Cloud gehen"** verwendet wird. Obwohl, keine API-Route hinterlegt wird und **maxxi.local**
 ---
 # Netzwerk & Funktionen
 
