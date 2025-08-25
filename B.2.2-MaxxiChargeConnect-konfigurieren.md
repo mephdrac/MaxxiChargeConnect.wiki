@@ -31,6 +31,10 @@ Default ist: **Nein**
 **Wichtig:** Ist "Ja" gewählt, so muss eine IP-Adresse angeben werden.
 
 ## Migrations-Sensoren erkennen?
+Default ist: **Nein**
+
+- Nein == Es wird nicht versucht, "alte" Sensoren der Yaml-Integration zu erkennen.
+- Ja == Es wird versucht, die "alten" Sensoren der Yaml-Integration zu erkennen (siehe [Migration](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.-Migration-von-Sensoren)
 
 ## Home Assistant übernimmt die Cloud-Funktion?
 
