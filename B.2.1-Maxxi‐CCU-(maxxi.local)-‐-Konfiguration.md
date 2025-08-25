@@ -5,9 +5,9 @@ Es zwei Möglichkeiten, die Daten von der Maxxi-CCU zu erhalten.
 - Abfangen der Daten, die an die Maxxi-Cloud gehen
 - Verwendung des sog. Webhooks
 
-## Screenshot von "maxxi.local"
+## Verwendung des Webhooks
 
-Auf der Seite "maxxi.local" des Maxxisun Gerätes (CCU) könne folgende Optionen ausgewählt werden:
+Auf der Seite **maxxi.local** des Maxxisun Gerätes (**CCU**) könne folgende Optionen ausgewählt werden:
 
 ![maxxi.local](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/maxxi_config.png)
 
