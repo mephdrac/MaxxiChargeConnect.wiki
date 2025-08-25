@@ -9,7 +9,7 @@ Es zwei Möglichkeiten, die Daten von der Maxxi-CCU zu erhalten.
 
 Auf der Seite **maxxi.local** des Maxxisun Gerätes (**CCU**) könne folgende Optionen ausgewählt werden:
 
-![maxxi.local](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/maxxi_config.png)
+![maxxi.local](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/maxxi_config_cloud.png)
 
 ### Cloudservice == "Nein"
 Cloudservice auf **"Ja"** bedeutet, dass die CCU direkt ihre Daten an "http://maxxisun.app:3001" schickt (siehe auch [maxxisun](https://maxxisun.app/cloud)) bei **"Nein"** schickt die Maxxisun-CCU keine Daten an "http://maxxisun.app:3001".
