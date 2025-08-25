@@ -48,3 +48,25 @@ Der Reverse-Proxy horcht auf dem Port 3001. Es ist wichtig, dass dieser bei Home
 **WICHTIG** Es muss die **richtige** Gerätenummer (z.B. **Maxxi-xxxxxxx-xxx**) hinterlegt sein, sonst können die Daten, die empfangen werden, nicht zugeordnet werden.
 
 ---
+# Daten teilen & abrufen
+Steuert, welche Daten zur Cloud gehen oder von dort abgerufen werden.
+
+## Messdaten and die Maxxisun-Cloud senden?
+Default ist **Nein**
+
+- Nein == MaxxiChargeConnect sendet keinerlei Daten an die Cloud.
+- Ja == MaxxiChargeConnect leitet entweder die Messdaten an die Cloud weiter. Dies sind entweder die abgefangenen Messdaten (**Messdaten abfangen statt an die Cloud zu senden?**) oder die Daten, die über den Webhook kommen.
+
+## Messdaten abfangen statt an die Cloud zu senden?
+Default ist **Nein**
+
+- Nein == Die Daten für die Cloud nicht abgefangen, um diese zu visualisieren. Es wird die Webhook-Einstellung verwendet.
+- Ja == Die Daten die von der CCU an die Cloud gehen, werden abgefangen. Die Webhook-Einstellung wird nicht verwendet.
+
+## Konfiguration einmalig aus der Cloud holen?
+Default ist **Nein**
+
+Wenn die Cloud-Funktionalität von MaxxiChargeConnect (Messdaten abfangen statt an die Cloud zu senden?) verwendet wird, so denkt die CCU sieh redet mit "http://maxxisun.app". Damit die CCU richtig arbeitet, benötigt sie eine Antwort der Cloud. Eine Konfiguration, diese wird hierüber einmalig von der Cloud geholt und dann gespeichert. D.h. danach wird immer diese gespeicherte Konfiguration der CCU geschickt.
+
+- Nein == Es wird kein Konfiguration aus der Cloud geladen und gecached.
+- Ja == Es wird einmalig die Konfiguration für die CCU aus der Cloud geladen und dann im Cache von MaxxiChargeConnect gespeichert. Dieser schalter wird dann auf "Nein" gesetzt.
