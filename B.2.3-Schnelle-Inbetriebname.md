@@ -12,4 +12,7 @@ Zu öffnest in Deinem Brower die URL: "http://maxxi.local" oder "http://deine-ip
 ## Jetzt scrollst Du auf der Seite nach unten und stellst folgendes ein:
 
 ![Cloud deaktivieren](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/maxxi_config.png)
+
+weitere [Infos](https://github.com/mephdrac/MaxxiChargeConnect/wiki/B.2.1-Maxxi%E2%80%90CCU-(maxxi.local)-%E2%80%90-Konfiguration)
+
 ---
