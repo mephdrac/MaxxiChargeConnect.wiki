@@ -34,7 +34,7 @@ Default ist: **Nein**
 Default ist: **Nein**
 
 - Nein == Es wird nicht versucht, "alte" Sensoren der Yaml-Integration zu erkennen.
-- Ja == Es wird versucht, die "alten" Sensoren der Yaml-Integration zu erkennen (siehe [Migration](https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.-Migration-von-Sensoren)
+- Ja == Es wird versucht, die "alten" Sensoren der Yaml-Integration zu erkennen (siehe [Migration])(https://github.com/mephdrac/MaxxiChargeConnect/wiki/A.-Migration-von-Sensoren)
 
 ## Home Assistant übernimmt die Cloud-Funktion?
 
