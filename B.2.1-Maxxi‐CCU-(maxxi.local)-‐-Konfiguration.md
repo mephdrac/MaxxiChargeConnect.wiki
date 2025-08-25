@@ -11,14 +11,14 @@ Auf der Seite **maxxi.local** des Maxxisun Gerätes (**CCU**) könne folgende Op
 
 ![maxxi.local](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/maxxi_config.png)
 
-### Cloudservice
+### Cloudservice == "Ja"
 Cloudservice auf **"Ja"** bedeutet, dass die CCU direkt ihre Daten an "http://maxxisun.app:3001" schickt (siehe auch [maxxisun](https://maxxisun.app/cloud)) bei **"Nein"** schickt die Maxxisun-CCU keine Daten an "http://maxxisun.app:3001".
 
-### Lokalen Server nutzen?
+### Lokalen Server nutzen? == "Nein"
 Siehe [maxxisun](https://maxxisun.app/cloud)
 Um Daten für MaxxiChargeConnect zu erhalten, muss diese Option auf "Ja" stehen, sobald der Coudservice auf "Nein" steht. Sonst kann MaxxiChargeConect keine Daten bekommen.
 
-### Api-Route
+### Api-Route == "http://DEIN_HOMEASSISTANT:PORT/api/webhook/WEBHOOK_ID"
 Siehe [maxxisun](https://maxxisun.app/cloud)
 Hier muss, wenn "Cloudservce" auf "Nein" und "Lokalen Server nutzen?" auf "Ja" steht der Link es Webhooks eingerichtet werden.
 
