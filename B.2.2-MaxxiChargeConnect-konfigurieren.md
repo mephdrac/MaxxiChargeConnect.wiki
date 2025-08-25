@@ -17,6 +17,8 @@ Ist ein freiwählbarer Text (ohne Leerzeichen) - dies ist die ID, ich die in der
 ---
 # Netzwerk & Funktionen
 
+![Konfiguration Schritt 2](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/config2.png)
+
 ## IP-Adresse der MaxxiCharge CCU
 Es ist ein optionales Feld, welches auch leer bleiben kann. Allerdings sind dann nur die Felder in der Integration aktiv, die per Webhook mit Daten versorgt werden. **(Empfehlung, bei dier Migration zunächst leer lassen und nach der Migration erst setzen)**.
 
@@ -51,7 +53,7 @@ Der Reverse-Proxy horcht auf dem Port 3001. Es ist wichtig, dass dieser bei Home
 # Daten teilen & abrufen
 Steuert, welche Daten zur Cloud gehen oder von dort abgerufen werden.
 
-![Konfiguration Schritt 2](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/config2.png)
+![Konfiguration Schritt 3](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/documentation/config3.png)
 
 ## Messdaten and die Maxxisun-Cloud senden?
 Default ist **Nein**
