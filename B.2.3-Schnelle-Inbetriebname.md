@@ -20,7 +20,7 @@ Dort steht dann folgenden:
 
 http://DEIN_HOMEASSISTANT:PORT/api/webhook/WEBHOOK_ID
 
-- **DEIN_HOMEASSISTANT*: Ist die IP (z.B. 192.168.178.45) oder der Name des Rechners auf dem Homeassistant installiert ist.
+- **DEIN_HOMEASSISTANT**: Ist die IP (z.B. 192.168.178.45) oder der Name des Rechners auf dem Homeassistant installiert ist.
 - **PORT**: der Standardport von Homeassistant lautet 8123
 - **WEBHOOK_ID**: Freier Text ohne Leerzeichen (z.B. "MeineHookId"). Dieser sollten aber kurz und vor allem eindeutig sein, d.h. wenn mehrere CCUs existieren muss jeder eine ander Webhook_id bekommen.
 
