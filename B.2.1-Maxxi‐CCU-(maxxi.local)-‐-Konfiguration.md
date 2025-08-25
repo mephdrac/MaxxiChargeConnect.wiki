@@ -7,7 +7,7 @@ Auf der Seite **maxxi.local** des Maxxisun Gerätes (**CCU**) könne folgende Op
 ## Cloudservice == "Nein"
 Cloudservice auf **"Ja"** bedeutet, dass die CCU direkt ihre Daten an "http://maxxisun.app:3001" schickt (siehe auch [maxxisun](https://maxxisun.app/cloud)) bei **"Nein"** schickt die Maxxisun-CCU keine Daten an "http://maxxisun.app:3001".
 
-
+---
 # Verwendung des Webhooks
 
 Auf der Seite **maxxi.local** des Maxxisun Gerätes (**CCU**) könne folgende Optionen ausgewählt werden:
