@@ -5,10 +5,10 @@ Hierzu gibt es folgende Neue Schieberegler:
 
 | Name  | Funktion   | Default   |
 |---|---|---|
-| Winterbetrieb |   |   |
-| S.-betr: Min. Ladung  |   |   |
-| W.-betr: Max. Ladung |   |   |
-| W.-betr: Min. Ladung |   |   |
+| Winterbetrieb | Schaltet den Winterbetrieb aus oder ein  | Aus  |
+| S.-betr: Min. Ladung  | Dieser Wert wird für die minimale Batterieentladung gesetzt, wenn der Winterbetriebschalter auf Aus gesetzt wird  |   0 %|
+| W.-betr: Max. Ladung | Bis zu dieser Grenze soll im Winterbetrieb die Batterie mind. geladen werden, bevor eine Entladung stattfindet  | 60 % |
+| W.-betr: Min. Ladung | Bis zu dieser Grenze darf die Batterie entladen werden, bis wieder in aufgeladen wird  | 20 %  |
 
 
 
