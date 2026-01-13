@@ -4,6 +4,8 @@ Mit der Version 2.7.0 ist die Winterbetriebfunktionalität verfügbar.
 
 Hierzu gibt es folgende Neue Schieberegler:
 
+![alt](https://github.com/mephdrac/MaxxiChargeConnect/blob/main/wiki/Winterbetrieb.png)
+
 
 | Name  | Funktion   | Default   |
 |---|---|---|
